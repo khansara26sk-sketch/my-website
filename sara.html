@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: hsl(210, 50%, 95%);
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu-card {
+      width: 350px;
+      margin: 40px auto;
+      border: 2px solid #333; /* Hex color */
+      border-radius: 10px;
+      padding: 20px;
+      background-color: rgb(255, 255, 255); /* RGB color */
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .menu-card h1 {
+      text-align: center;
+      color: #e63946;
+    }
+
+    .menu-section {
+      margin-bottom: 20px;
+    }
+
+    .menu-section h2 {
+      color: hsl(150, 60%, 30%);
+      border-bottom: 2px solid #333;
+      padding-bottom: 5px;
+    }
+
+    .food-item {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .food-item img {
+      width: 60px;
+      height: 60px;
+      margin-right: 15px;
+      border-radius: 8px;
+    }
+
+    .food-details {
+      flex-grow: 1;
+    }
+
+    .price {
+      font-weight: bold;
+      color: rgb(34, 139, 34);
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-card">
+    <h1>🍴 My Restaurant</h1>
+
+    <div class="menu-section">
+      <h2>Starters</h2>
+      <ul>
+        <li class="food-item">
+          <img src="images/vegetable-noodle-soup-sq.jpg" alt="Soup">
+          <div class="food-details">
+            Tomato Soup <span class="price">₹120</span>
+          </div>
+        </li>
+        <li class="food-item">
+          <img src="images/download (2).jpg" alt="Salad">
+          <div class="food-details">
+            Fresh Salad <span class="price">₹150</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h2>Main Course</h2>
+      <ol>
+        <li class="food-item">
+          <img src="images/pizza-recipe-1.jpg" alt="Pizza">
+          <div class="food-details">
+            Margherita Pizza <span class="price">₹350</span>
+          </div>
+        </li>
+        <li class="food-item">
+          <img src="images/white-sauce-pasta.jpg" alt="Pasta">
+          <div class="food-details">
+            Creamy Pasta <span class="price">₹300</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+  </div>
+</body>
+</html>

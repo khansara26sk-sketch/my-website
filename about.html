@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+
+    <style>
+        
+#head {
+    text-align: center;
+    color: green;
+}
+        .form{
+            text-align: center;
+            font-size: 140%;
+        }
+        /* Navbar Container */
+body {
+  background-color: #d6ff9d;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: black;      /* black background for navbar */
+  padding: 15px 0;              /* vertical padding */
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;      /* centers links */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 40px;               /* space between links */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;                 /* link color */
+  font-size: 18px;
+  font-weight: bold;
+  background-color: black;      /* black background */
+  padding: 10px 20px;           /* inner padding */
+  border-radius: 5px;           /* rounded corners */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #00bfff;    /* blue highlight on hover */
+  color: black;                 /* text becomes black on hover */
+}
+.footer {
+  background-color: #000; /* black background */
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer .social-icons a {
+  color: #fff; /* white icons */
+  margin: 0 15px; /* spacing between icons */
+  font-size: 24px; /* icon size */
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer .social-icons a:hover {
+  color: #1db954; /* green hover for effect, you can customize */
+  transform: scale(1.2);
+}
+
+.starbucks-icon {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  transition: transform 0.3s;
+}
+
+.starbucks-icon:hover {
+  transform: scale(1.2);
+}
+
+    </style>
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav"> </div>
+<ul class="navlinks">
+    <li><a href="homepage.html">Home</a> </li>
+    <li><a href="menu.html">Menu</a> </li>
+    <li><a href="about">Sign-Up</a> </li>
+</ul>
+</nav>
+    <h1 id="head">Sign-Up</h1>
+    <form class="form">
+Name:
+<input type="text" name="text" id="name" placeholder="Enter your name" required>
+<br><br>
+Date of Birth:
+<input type="date" name="date" id="date of birth" required>
+<br><br>
+Contact Number:
+<input type="tel" name="phone" id="phone" placeholder="Enter your number" required>
+<br><br>
+Email Id:
+<input type="email" name="email" id="email" placeholder="Enter your email id" required>
+<br><br>
+Username:
+<input type="name" id="name" name="name" placeholder="Create your username" required>
+<br><br>
+Password:
+<input type="password" name="password" id="password" placeholder="password" required>
+<br><br>
+Address:
+<input type="address" name="address" id="address" placeholder="address" required>
+<br><br>
+Gender:
+<input type="radio" name="gender" id="gender" required>Male
+<input type="radio" name="gender" id="gender" required>Female
+<input type="radio" name="gender" id="gender" required>Others
+<br><br>
+<input type="submit" value="send" required>
+    </form>
+    <br>
+    <footer>
+<footer class="footer">
+  <div class="social-icons">
+    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.snapchat.com" target="_blank"><i class="fab fa-snapchat"></i></a>
+    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.starbucks.com" target="_blank"><i class="fab fa-spotify"></i></a> <!-- Starbucks doesn't have a brand icon in Font Awesome, but you could use a custom image -->
+  </div>
+  <a href="https://www.starbucks.com" target="_blank">
+  <img src="images/Starbucks_Corporation_Logo_2011.svg.png" alt="Starbucks" class="starbucks-icon" width="170" height="170">
+</a>
+
+</footer>
+</body>
+</html>
